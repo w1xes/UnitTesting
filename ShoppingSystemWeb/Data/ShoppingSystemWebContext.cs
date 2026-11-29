@@ -22,6 +22,7 @@ namespace ShoppingSystemWeb.Data
 			this.option = option;
 		}
 
-		public DbSet<ShoppingSystemWeb.Models.Product> Product { get; set; }
+		// virtual so that Moq can substitute the DbSet in unit tests.
+		public virtual DbSet<ShoppingSystemWeb.Models.Product> Product { get; set; }
     }
 }
